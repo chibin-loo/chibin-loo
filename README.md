@@ -9,21 +9,21 @@ Computer science at Purdue, math minor, class of 2028. I build LLM agents that m
 
 ### Research
 
-<img src="assets/icons/robot.svg" width="20" align="center" alt=""> &nbsp;**[Trustworthy ML](https://github.com/huypham-0607/TML-DockerToolchain)** &nbsp;An agent that turns a paper's code into a working Docker environment
+<img src="assets/icons/robot.svg" width="20" align="top" alt=""> &nbsp;**[Trustworthy ML](https://github.com/huypham-0607/TML-DockerToolchain)** &nbsp;An agent that turns paper code into working Docker setups
 
-<img src="assets/icons/lens.svg" width="20" align="center" alt=""> &nbsp;**[Propaganda detection](https://github.com/advaitb2028/AI4SM_Propaganda_Analysis)** &nbsp;Five models compared on 35,986 news articles, up to 94.0% accuracy
+<img src="assets/icons/lens.svg" width="20" align="top" alt=""> &nbsp;**[Propaganda detection](https://github.com/advaitb2028/AI4SM_Propaganda_Analysis)** &nbsp;Five models on 35,986 articles, up to 94.0% accuracy
 
 ### Projects
 
-<img src="assets/icons/mod.svg" width="20" align="center" alt=""> &nbsp;**[Craft-A-Lie](https://github.com/chibin-loo/Craft-A-Lie)** &nbsp;A find-the-imposter minigame mod for Minecraft
+<img src="assets/icons/mod.svg" width="20" align="top" alt=""> &nbsp;**[Craft-A-Lie](https://github.com/chibin-loo/Craft-A-Lie)** &nbsp;A find-the-imposter minigame mod for Minecraft
 
-<img src="assets/icons/calendar.svg" width="20" align="center" alt=""> &nbsp;**[AllInCalendar](https://github.com/chibin-loo/AllInCalendar)** &nbsp;A desktop planner that schedules your work before each deadline
+<img src="assets/icons/calendar.svg" width="20" align="top" alt=""> &nbsp;**[AllInCalendar](https://github.com/chibin-loo/AllInCalendar)** &nbsp;A desktop planner that schedules your work before each deadline
 
-<img src="assets/icons/page.svg" width="20" align="center" alt=""> &nbsp;**[Bivio for Windows](https://github.com/chibin-loo/Bivio-for-Windows)** &nbsp;A Windows port of [Bivio](https://github.com/kshtomar/Bivio), an offline LaTeX editor
+<img src="assets/icons/page.svg" width="20" align="top" alt=""> &nbsp;**[Bivio for Windows](https://github.com/chibin-loo/Bivio-for-Windows)** &nbsp;A Windows port of [Bivio](https://github.com/kshtomar/Bivio), an offline LaTeX editor
 
-<img src="assets/icons/phone.svg" width="20" align="center" alt=""> &nbsp;**[Pocket Studio](https://github.com/chibin-loo/Pocket-Studio)** &nbsp;Make Roblox games by chatting with Claude on your phone
+<img src="assets/icons/phone.svg" width="20" align="top" alt=""> &nbsp;**[Pocket Studio](https://github.com/chibin-loo/Pocket-Studio)** &nbsp;Make Roblox games by chatting with Claude on your phone
 
-<img src="assets/icons/house.svg" width="20" align="center" alt=""> &nbsp;**BoilerNest** &nbsp;Rent and floor plan data for an app that ranks apartments by commute
+<img src="assets/icons/house.svg" width="20" align="top" alt=""> &nbsp;**BoilerNest** &nbsp;Rent and floor plan data for an app that ranks apartments by commute
 
 ### Tools
 
